@@ -4,6 +4,8 @@ import { OrnateCorners } from "@/components/Ornaments";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 
+const qrisImage = `${import.meta.env.BASE_URL}images/ContohQRIS.png`;
+
 /** Gift donasi digital menggunakan gambar QRIS yang disediakan. */
 export default function Gift() {
   return (
@@ -30,7 +32,7 @@ export default function Gift() {
 
             <div className="mx-auto mt-6 flex w-64 max-w-full items-center justify-center rounded-xl border border-gold-dark/40 bg-white p-3 shadow-inner">
               <img
-                src="/images/ContohQRIS.png"
+                src={qrisImage}
                 alt="Kode QRIS untuk donasi kepada mempelai"
                 className="h-auto max-h-72 w-full object-contain"
                 loading="lazy"

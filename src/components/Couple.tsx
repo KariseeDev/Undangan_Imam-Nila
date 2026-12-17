@@ -6,23 +6,17 @@ import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 
 function PersonCard({ person, delay }: { person: PersonProfile; delay: number }) {
-  const portrait = person.initial === wedding.groom.initial
-    ? "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=480&q=80"
-    : "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=480&q=80";
   return (
     <Reveal delay={delay} dir={person.initial === wedding.groom.initial ? "left" : "right"}>
       <article className="paper-card ornate-frame relative h-full rounded-xl px-6 py-10 text-center sm:px-8">
         <OrnateCorners />
 
-        {/* Foto sementara dalam mandala berputar pelan */}
+        {/* Inisial dalam mandala berputar pelan */}
         <div className="relative mx-auto h-32 w-32">
           <Mandala className="animate-spin-slower absolute inset-0 h-full w-full text-gold-dark/80" />
-          <img
-            src={portrait}
-            alt={`Foto sementara ${person.callName}`}
-            className="absolute inset-3 h-[calc(100%-1.5rem)] w-[calc(100%-1.5rem)] rounded-full border-2 border-gold/70 object-cover shadow-md"
-            loading="lazy"
-          />
+          <span className="font-script absolute inset-0 flex items-center justify-center text-6xl text-brown">
+            {person.initial}
+          </span>
         </div>
 
         <h3 className="font-script mt-6 text-4xl text-brown sm:text-[44px]">
@@ -55,7 +49,7 @@ function PersonCard({ person, delay }: { person: PersonProfile; delay: number })
   );
 }
 
-/** Profil kedua mempelai dengan foto sementara yang dapat diganti nanti. */
+/** Profil kedua mempelai memakai ornamen tradisional tanpa foto. */
 export default function Couple() {
   return (
     <section id="mempelai" className="relative overflow-hidden bg-beige">
