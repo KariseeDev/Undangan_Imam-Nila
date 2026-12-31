@@ -9,7 +9,6 @@ import Hero from "@/components/Hero";
 import Couple from "@/components/Couple";
 import Event from "@/components/Event";
 import Guestbook from "@/components/Guestbook";
-import Gift from "@/components/Gift";
 import Footer from "@/components/Footer";
 import { gamelan } from "@/lib/gamelan";
 import { guestNameFromUrl } from "@/lib/utils";
@@ -48,7 +47,6 @@ export default function App() {
         <Couple />
         <Event />
         <Guestbook />
-        <Gift />
       </main>
       <Footer />
 
