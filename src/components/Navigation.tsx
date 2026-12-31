@@ -1,6 +1,5 @@
 import {
   CalendarDays,
-  Gift,
   Heart,
   Home,
   MessageCircle,
@@ -15,7 +14,6 @@ const ITEMS: { id: string; label: string; Icon: LucideIcon }[] = [
   { id: "acara", label: "Acara", Icon: CalendarDays },
   { id: "cerita", label: "Kisah", Icon: Heart },
   { id: "ucapan", label: "Ucapan", Icon: MessageCircle },
-  { id: "gift", label: "Gift", Icon: Gift },
 ];
 
 const IDS = ITEMS.map((item) => item.id);
