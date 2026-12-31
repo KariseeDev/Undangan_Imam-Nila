@@ -8,7 +8,6 @@ import ScrollProgress from "@/components/ScrollProgress";
 import Hero from "@/components/Hero";
 import Couple from "@/components/Couple";
 import Event from "@/components/Event";
-import LoveStory from "@/components/LoveStory";
 import Guestbook from "@/components/Guestbook";
 import Gift from "@/components/Gift";
 import Footer from "@/components/Footer";
@@ -48,7 +47,6 @@ export default function App() {
         <Hero />
         <Couple />
         <Event />
-        <LoveStory />
         <Guestbook />
         <Gift />
       </main>
