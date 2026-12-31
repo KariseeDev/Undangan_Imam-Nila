@@ -1,10 +1,11 @@
-import { Clock, Gem, MapPin, PartyPopper } from "lucide-react";
+import { Clock, ExternalLink, Gem, MapPin, PartyPopper } from "lucide-react";
 import { wedding } from "@/config/wedding";
 import type { WeddingEventData } from "@/types";
 import { Gunungan, OrnateCorners } from "@/components/Ornaments";
 import Countdown from "@/components/Countdown";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
+import { mapsUrl } from "@/lib/utils";
 
 function EventCard({
   event,
@@ -52,7 +53,6 @@ function EventCard({
           {event.venue}
         </p>
 
-        {/* Google Maps dinonaktifkan sementara.
         <a
           href={mapsUrl(event.mapsQuery)}
           target="_blank"
@@ -62,7 +62,6 @@ function EventCard({
           <ExternalLink className="h-4 w-4" />
           Lihat Google Maps
         </a>
-        */}
       </article>
     </Reveal>
   );

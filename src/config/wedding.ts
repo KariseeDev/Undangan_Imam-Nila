@@ -50,9 +50,8 @@ export const wedding = {
       date: "14 Januari 2027",
       dateISO: "2027-01-14T07:00:00+07:00",
       time: "Pukul 07.00 WIB s.d. selesai",
-      venue:
-        "Jl. Walisinongko Dk. Krajan Kidul, RT 03 / RW 02, Ds. Terban, Warungasem, Kab. Batang",
-      mapsQuery: "Jl. Walisinongko, Krajan Kidul, Terban, Warungasem, Kabupaten Batang",
+      venue: "Jl. Otto Iskandar Dinata, RT 01 / RW 04, Gang 14",
+      mapsQuery: "Jl. Otto Iskandar Dinata, RT 01 RW 04, Gang 14",
     },
     {
       id: "resepsi",
@@ -62,9 +61,8 @@ export const wedding = {
       date: "14 Januari 2027",
       dateISO: "2027-01-13T19:30:00+07:00",
       time: "Pukul 19.30 WIB s.d. selesai",
-      venue:
-        "Soko - Pekalongan",
-      mapsQuery: "Jl. Walisinongko, Krajan Kidul, Terban, Warungasem, Kabupaten Batang",
+      venue: "Jl. Otto Iskandar Dinata, RT 01 / RW 04, Gang 14",
+      mapsQuery: "Jl. Otto Iskandar Dinata, RT 01 RW 04, Gang 14",
     },
   ] satisfies WeddingEventData[],
 
