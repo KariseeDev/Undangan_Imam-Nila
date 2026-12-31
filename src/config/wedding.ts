@@ -50,8 +50,8 @@ export const wedding = {
       date: "14 Januari 2027",
       dateISO: "2027-01-14T07:00:00+07:00",
       time: "Pukul 07.00 WIB s.d. selesai",
-      venue: "Jl. Otto Iskandar Dinata, RT 01 / RW 04, Gang 14",
-      mapsQuery: "Jl. Otto Iskandar Dinata, RT 01 RW 04, Gang 14",
+      venue: "Jl. Otto Iskandar Dinata, RT 01 / RW 04, Gang 14, Soko, Pekalongan",
+      mapsQuery: "https://www.google.com/maps/place/6%C2%B055%2739.9%22S+109%C2%B041%2737.7%22E/@-6.92774,109.693797,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-6.92774!4d109.693797?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
     },
     {
       id: "resepsi",
@@ -61,8 +61,8 @@ export const wedding = {
       date: "14 Januari 2027",
       dateISO: "2027-01-13T19:30:00+07:00",
       time: "Pukul 19.30 WIB s.d. selesai",
-      venue: "Jl. Otto Iskandar Dinata, RT 01 / RW 04, Gang 14",
-      mapsQuery: "Jl. Otto Iskandar Dinata, RT 01 RW 04, Gang 14",
+      venue: "Jl. Otto Iskandar Dinata, RT 01 / RW 04, Gang 14, Soko, Pekalongan",
+      mapsQuery: "https://www.google.com/maps/place/6%C2%B055%2739.9%22S+109%C2%B041%2737.7%22E/@-6.92774,109.693797,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-6.92774!4d109.693797?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
     },
   ] satisfies WeddingEventData[],
 

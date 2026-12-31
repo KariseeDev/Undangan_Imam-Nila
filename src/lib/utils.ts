@@ -31,6 +31,7 @@ export function formatDateTime(iso: string): string {
 
 /** URL Google Maps untuk sebuah alamat/kueri. */
 export function mapsUrl(query: string): string {
+  if (/^https:\/\//i.test(query)) return query;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
