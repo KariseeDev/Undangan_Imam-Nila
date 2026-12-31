@@ -11,7 +11,7 @@ export const wedding = {
   /** Judul umum */
   title: "The Wedding of",
   coupleShort: "Imam & Nila",
-  dateDisplay: "Rabu · 13 Januari 2027---",
+  dateDisplay: "Rabu · 13 Januari 2027",
 
   /** Target hitung mundur (ISO 8601, WIB = UTC+7) */
   countdownTarget: "2027-01-14T07:00:00+07:00",
